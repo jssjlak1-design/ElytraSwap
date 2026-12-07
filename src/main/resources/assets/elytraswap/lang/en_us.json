@@ -1,0 +1,6 @@
+{
+  "key.category.elytraswap.main": "Elytra Swap",
+  "key.elytraswap.swap": "Swap chestplate <-> elytra",
+  "message.elytraswap.no_elytra": "No elytra in your inventory",
+  "message.elytraswap.no_chestplate": "No chestplate in your inventory"
+}

@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "elytraswap",
+	"version": "${version}",
+	"name": "Elytra Swap",
+	"description": "Swaps your chestplate for an elytra on a key you choose in Controls. Press again to swap back.",
+	"authors": [
+		"elytraswap"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/elytraswap/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"ru.elytraswap.ElytraSwapClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
